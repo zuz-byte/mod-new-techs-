@@ -1,0 +1,12 @@
+{
+  "type": "item",
+  "name": "Orium",
+  "description": "Used in armor and electronics.",
+  "color": "ffb84d",
+  "cost": 1.0,
+  "charge": 4.5,
+  "explosiveness": 0,
+  "flammability": 0,
+  "radioactivity": 0,
+  "hardness": 0
+}

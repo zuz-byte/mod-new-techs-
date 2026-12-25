@@ -1,0 +1,12 @@
+{
+  "type": "item",
+  "name": "Tentranium",
+  "description": "Used in core technologies on planet L-649.",
+  "color": "b266ff",
+  "cost": 1.0,
+  "charge": 0.3,
+  "explosiveness": 0,
+  "flammability": 0,
+  "radioactivity": 0,
+  "hardness": 0
+}

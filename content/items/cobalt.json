@@ -1,0 +1,11 @@
+{
+  "type": "item",
+  "name": "Cobalt",
+  "description": "Used in many L-649 technologies and as fuel.",
+  "color": "4a6fa5",
+  "cost": 1.0,
+  "explosiveness": 0.6,
+  "flammability": 1.2,
+  "radioactivity": 0,
+  "hardness": 0
+}
