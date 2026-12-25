@@ -1,0 +1,45 @@
+{
+  "type": "mech",
+  "name": "Ball",
+  "description": "Fires ballistic shells at enemy targets.",
+  "speed": 0.267,
+  "health": 1160,
+  "armor": 7,
+  "hitSize": 12,
+  "itemCapacity": 65,
+  "stepShake": 0.5,
+  "stepSound": "mechStep",
+  "mechStepParticles": true,
+  "canDrown": true,
+  "allowLegStep": false,
+  "flying": false,
+  "lowAltitude": false,
+  "hovering": false,
+  "targetAir": false,
+  "targetGround": true,
+  "weapons": [
+    {
+      "name": "plasma-mortar",
+      "reload": 120,
+      "x": 0,
+      "y": 0,
+      "shootSound": "shootOmura",
+      "bullet": {
+        "type": "ArtilleryBulletType",
+        "speed": 3,
+        "damage": 125,
+        "lifetime": 69,
+        "width": 12,
+        "height": 12,
+        "splashDamageRadius": 40,
+        "splashDamage": 125,
+        "collides": true,
+        "collidesTiles": false,
+        "hitEffect": "blastExplosion",
+        "hitSound": "explosionQuad",
+        "backColor": "b266ff",
+        "frontColor": "ffffff"
+      }
+    }
+  ]
+}

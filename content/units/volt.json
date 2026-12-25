@@ -1,0 +1,37 @@
+{
+  "type": "mech",
+  "name": "Volt",
+  "description": "Shoots lightning at ground enemy targets.",
+  "speed": 0.533,
+  "health": 720,
+  "armor": 3,
+  "hitSize": 8.88,
+  "itemCapacity": 45,
+  "outlineRadius": 0.5,
+  "canDrown": true,
+  "allowLegStep": false,
+  "flying": false,
+  "lowAltitude": false,
+  "hovering": false,
+  "targetAir": false,
+  "targetGround": true,
+  "weapons": [
+    {
+      "name": "zapper",
+      "reload": 30,
+      "x": 5,
+      "y": 0,
+      "shootSound": "shootCollaris",
+      "bullet": {
+        "type": "LightningBulletType",
+        "damage": 45,
+        "lightningLength": 14,
+        "lightningColor": "7db6ff",
+        "pierce": true,
+        "pierceCap": 3,
+        "lifetime": 14,
+        "speed": 0
+      }
+    }
+  ]
+}

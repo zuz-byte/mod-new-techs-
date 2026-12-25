@@ -1,0 +1,69 @@
+
+{
+  "type": "mech",
+  "name": "Kilowatt",
+  "description": "Fires energy missiles and lightning discharges at enemy targets.",
+   "speed": 0.4,
+  "health": 2760,
+  "armor": 12,
+  "hitSize": 20,
+  "itemCapacity": 125,
+  "buildSpeed": 0.25,
+  "stepSound": "mechStep",
+  "mechStepParticles": true,
+  "canDrown": true,
+  "allowLegStep": false,
+  "flying": false,
+  "lowAltitude": false,
+  "hovering": false,
+  "targetAir": false,
+  "targetGround": true,
+  "weapons": [
+    {
+      "name": "zapper",
+      "reload": 60,
+      "x": 6,
+      "y": 0,
+      "shootSound": "shootCollaris",
+      "bullet": {
+        "type": "LightningBulletType",
+        "damage": 45,
+        "lightningLength": 32,
+        "lightningColor": "7db6ff",
+        "pierce": true,
+        "pierceCap": 3,
+        "lifetime": 7,
+        "speed": 0
+      }
+    },
+    {
+      "name": "plasma-missile",
+      "reload": 120,
+      "x": 8,
+      "y": 4,
+      "shootSound": "shootMissile",
+      "bullet": {
+        "type": "MissileBulletType",
+        "speed": 3,
+        "damage": 65,
+        "lifetime": 85,
+        "width": 12,
+        "height": 12,
+        "homingPower": 0.8,
+        "homingRange": 160,
+        "splashDamageRadius": 24,
+        "splashDamage": 20,
+        "lightning": 5,
+        "lightningDamage": 10,
+        "lightningLength": 8,
+        "collides": true,
+        "collidesTiles": true,
+        "hitEffect": "blastExplosion",
+        "hitSound": "explosionQuad",
+        "trailEffect": "none",
+        "backColor": "7db6ff",
+        "frontColor": "ffffff"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "type": "legs",
+  "name": "Roundness",
+  "description": "Fires homing energy shells at enemy targets.",
+   "speed": 0.4333,
+  "health": 3750,
+  "armor": 20,
+  "hitSize": 24,
+  "itemCapacity": 230,
+  "legCount": 4,
+  "legLength": 16,
+  "legForwardScl": 0.75,
+  "legMoveSpace": 1.25,
+  "legBaseOffset": 3,
+  "legSplashDamage": 15,
+  "legSplashRange": 8,
+  "hovering": true,
+  "canDrown": true,
+  "allowLegStep": true,
+  "flying": false,
+  "targetAir": false,
+  "targetGround": true,
+  "stepSound": "walkerStep",
+  "mechStepParticles": true,
+  "weapons": [
+    {
+      "name": "energy-core-1",
+      "reload": 20,
+      "x": 0,
+      "y": 0,
+      "shootSound": "shootMissilePlasma",
+      "bullet": {
+        "type": "BasicBulletType",
+        "speed": 4,
+        "damage": 150,
+        "lifetime": 54,
+        "width": 12,
+        "height": 12,
+        "homingPower": 0.8,
+        "homingRange": 160,
+        "status": "electrified",
+        "statusDuration": 180,
+        "trailEffect": "none",
+        "backColor": "7db6ff",
+        "frontColor": "ffffff"
+      }
+    }
+  ]
+}

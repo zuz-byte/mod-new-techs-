@@ -1,0 +1,90 @@
+{
+  "type": "mech",
+  "name": "Shock",
+  "description": "Heavy mech armed with twin zappers, dual electric mortars, and a central energy core laser.",
+  "health": 10500,
+  "armor": 35,
+  "hitSize": 32,
+  "speed": 0.267,
+  "stepSound": "mechStepHeavy",
+  "mechStepParticles": true,
+  "itemCapacity": 450,
+  "canDrown": true,
+  "allowLegStep": false,
+  "flying": false,
+  "lowAltitude": false,
+  "hovering": false,
+  "targetAir": false,
+  "targetGround": true,
+  "weapons": [
+    {
+      "name": "zapper",
+      "reload": 30,
+      "x": 14,
+      "y": 4,
+      "mirror": true,
+      "shootSound": "shootCollaris",
+      "bullet": {
+        "type": "LightningBulletType",
+        "damage": 45,
+        "lightningLength": 14,
+        "lightningColor": "7db6ff",
+        "pierce": true,
+        "pierceCap": 3,
+        "lifetime": 14,
+        "speed": 0
+      }
+    },
+    {
+      "name": "electric-mortar",
+      "reload": 60,
+      "x": 10,
+      "y": -6,
+      "mirror": true,
+      "rotate": true,
+      "shootSound": "shootToxopidShotgun",
+      "bullet": {
+        "type": "ArtilleryBulletType",
+        "speed": 4,
+        "lifetime": 70,
+        "damage": 250,
+        "splashDamage": 250,
+        "splashDamageRadius": 64,
+        "width": 16,
+        "height": 16,
+        "frontColor": "ffffff",
+        "backColor": "7db6ff",
+        "hitEffect": "blastExplosion",
+        "hitSound": "explosionQuad",
+        "lightning": 10,
+        "lightningDamage": 20,
+        "lightningLength": 10,
+        "lightningColor": "7db6ff",
+        "collides": true,
+        "collidesTiles": false
+      }
+    },
+    {
+      "name": "electric-core-2",
+      "reload": 300,
+      "x": 0,
+      "y": 0,
+      "mirror": false,
+      "rotate": true,
+      "continuous": true,
+      "shootSound": "beamMeltdown",
+      "bullet": {
+        "type": "ContinuousLaserBulletType",
+        "damage": 78,
+        "damageInterval": 1,
+        "length": 280,
+        "width": 8,
+        "lifetime": 240,
+        "status": "melting",
+        "statusDuration": 600,
+        "colors": ["7db6ff", "a3ccff", "d1e6ff", "ffffff"],
+        "drawSize": 420
+      }
+    }
+  ]
+}
