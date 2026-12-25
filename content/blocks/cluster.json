@@ -1,0 +1,39 @@
+{
+  "type": "PowerTurret",
+  "name": "Cluster",
+  "description": "Repairs nearby allied structures with lasers.",
+  "size": 2,
+  "health": 1125,
+  "armor": 20,
+  "buildTime": 660,
+  "category": "turret",
+  "requirements": [
+    "orium/230",
+    "plastolite/100"
+  ],
+  "consumes": {
+    "power": 7.5
+  },
+  "targetHealing": true,
+  "targetAir": false,
+  "targetGround": false,
+  "targetBlocks": false,
+  "reload": 15,
+  "range": 120,
+  "shootSound": "shootAlpha",
+  "rotateSpeed": 5,
+  "shootType": {
+    "type": "LaserBoltBulletType",
+    "speed": 5,
+    "damage": 0,
+    "healPercent": 5,
+    "lifetime": 24,
+    "width": 4,
+    "height": 4,
+    "hitEffect": "smoke",
+    "hitColor": "90ee90",
+    "backColor": "90ee90",
+    "frontColor": "ffffff",
+    "collidesTeam": true
+  }
+}

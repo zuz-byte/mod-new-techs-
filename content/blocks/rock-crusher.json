@@ -1,0 +1,22 @@
+{
+  "type": "WallCrafter",
+  "name": "Rock Crusher",
+  "description": "Destroys walls with blades, crushing them into sand.",
+  "size": 2,
+  "health": 260,
+  "armor": 0,
+  "buildTime": 120,
+  "category": "production",
+  "requirements": [
+    "tentranium/40",
+    "graphite/30",
+    "silicon/20"
+  ],
+  "consumes": {
+    "power": 0.333
+  },
+  "drillTime": 60,
+  "output": "sand",
+  "attribute": "sand",
+  "rotateSpeed": 2.0
+}

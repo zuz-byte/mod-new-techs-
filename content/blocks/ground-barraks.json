@@ -1,0 +1,47 @@
+{
+  "type": "UnitFactory",
+  "name": "Ground Barracks",
+  "description": "Produces ground combat units. Units can be output directly or to a ground unit reformer.",
+  "size": 5,
+  "health": 1110,
+  "armor": 0,
+  "buildTime": 600,
+  "category": "units",
+  "requirements": [
+    "tentranium/650",
+    "cobalt/750",
+    "graphite/400",
+    "silicon/500"
+  ],
+  "consumes": {
+    "power": 10.83
+  },
+  "plans": [
+    {
+      "unit": "volt",
+      "time": 1500,
+      "requirements": [
+        "plastolite/145",
+        "silicon/125"
+      ]
+    },
+    {
+      "unit": "ball",
+      "time": 2700,
+      "requirements": [
+        "silicon/230",
+        "cobalt/90",
+        "orium/60"
+      ]
+    },
+    {
+      "unit": "epicenter",
+      "time": 1800,
+      "requirements": [
+        "silicon/160",
+        "plastolite/110",
+        "cobalt/70"
+      ]
+    }
+  ]
+}

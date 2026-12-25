@@ -1,0 +1,22 @@
+{
+  "type": "Drill",
+  "name": "Optical Drill",
+  "description": "Heats and mines ores with optical lenses.",
+  "size": 2,
+  "health": 240,
+  "armor": 0,
+  "buildTime": 240,
+  "category": "production",
+  "requirements": [
+    "tentranium/24"
+  ],
+  "consumes": {
+    "power": 1.0
+  },
+  "tier": 3,
+  "drillTime": 279,
+  "drawMineItem": true,
+  "drillEffect": "mineSmall",
+  "loopSound": "buildLoop",
+  "rotateSpeed": 2.0
+}

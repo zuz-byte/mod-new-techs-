@@ -1,0 +1,40 @@
+{
+  "type": "ItemTurret",
+  "name": "Knife",
+  "description": "Fires an armor-piercing shell at enemy targets.",
+  "size": 2,
+  "health": 2160,
+  "armor": 15,
+  "buildTime": 300,
+  "category": "turret",
+  "requirements": [
+    "cobalt/60",
+    "plastolite/100"
+  ],
+  "consumes": {
+    "power": 6.0
+  },
+  "ammoTypes": {
+    "plastolite": {
+      "type": "MissileBulletType",
+      "speed": 4,
+      "damage": 125,
+      "lifetime": 40,
+      "width": 12,
+      "height": 12,
+      "pierce": true,
+      "pierceCap": 2,
+      "splashDamageRadius": 8,
+      "splashDamage": 25,
+      "trailEffect": "smoke",
+      "hitEffect": "smoke",
+      "shootSound": "explosionQuad",
+      "backColor": "2e8b57",
+      "frontColor": "90ee90",
+    }
+  },
+  "reload": 90,
+  "range": 160,
+  "maxAmmo": 10,
+  "rotateSpeed": 5
+}

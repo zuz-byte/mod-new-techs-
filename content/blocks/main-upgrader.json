@@ -1,0 +1,29 @@
+{
+  "type": "Reconstructor",
+  "name": "Main Unit Upgrader",
+  "description": "Upgrades inserted combat units to level 2.",
+  "size": 7,
+  "health": 2500,
+  "armor": 5,
+  "buildTime": 900,
+  "category": "units",
+  "requirements": [
+    "silicon/760",
+    "cobalt/900",
+    "graphite/1200",
+    "tentranium/1350"
+  ],
+  "consumes": {
+    "power": 5.0,
+    "items": [
+      "tentranium/340",
+      "graphite/400",
+      "silicon/120"
+    ]
+  },
+  "constructTime": 2700,
+  "upgrades": [
+    ["volt", "kilowatt"],
+    ["ball", "roundness"]
+  ]
+}
